@@ -88,6 +88,6 @@ AI makes the choices. Code enforces identity, permissions, trust and stopping, s
 - Checks confirm that practice answers are right, not that a question suits its topic.
 
 
-## Put it on Vercel
+## Live on Vercel
 
-Import the GitHub repository at https://vercel.com/new and add `GEMINI_API_KEY` under Environment Variables. No other settings are needed.
+https://agentlink-lemon.vercel.app/
