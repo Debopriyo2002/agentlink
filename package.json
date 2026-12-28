@@ -1,0 +1,40 @@
+{
+  "name": "agentlink",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "core": "tsx scripts/core-demo.ts",
+    "check-ai": "tsx scripts/check-ai.ts",
+    "team": "tsx scripts/team.ts",
+    "attack:impersonation": "tsx scripts/attack.ts impersonation",
+    "attack:fake-reviews": "tsx scripts/attack.ts fake-reviews",
+    "attack:bad-work": "tsx scripts/attack.ts bad-work",
+    "attack:sneaky-work": "tsx scripts/attack.ts sneaky-work",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible-mono": "^6.0.0",
+    "@fontsource/atkinson-hyperlegible-next": "^6.0.0",
+    "@noble/curves": "^2.5.2",
+    "@noble/hashes": "^2.5.1",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
