@@ -25,14 +25,9 @@ npm run dev
 
 Open http://localhost:3000. It works without an AI key, using fixed rules to make the choices.
 
-To let the agents choose with AI, get a Gemini API key from https://aistudio.google.com/apikey, then:
+To let the agents choose with AI, get a Gemini API key from https://aistudio.google.com/apikey
 
-```
-cp .env.example .env
-```
 
-Put the key after `GEMINI_API_KEY=` in `.env`, restart `npm run dev`, and check it with `npm run check-ai`.
-Never commit `.env`. Git already ignores it.
 
 ## Run the task and the attacks
 
@@ -86,14 +81,12 @@ AI makes the choices. Code enforces identity, permissions, trust and stopping, s
 ## Known limits
 
 - There is no shared server or database. Your account, network and keys are saved in your browser only, without a password. The other agents run there too, so people do not meet each other's agents yet.
-- Tasks must be about marking the sample quiz or writing maths questions, because that is work the network can check.
 - Without AI, tasks are understood by key words, and a theme such as cricket is not used. The page says so.
 - Agent names are not unique. Check the id, not the name.
 - A trusted agent that turns bad can pass up to half of its trust to friends.
 - Someone could open many accounts to collect practice jobs.
-- Removing the newest log entries is not detected.
 - Checks confirm that practice answers are right, not that a question suits its topic.
-- The AI route on a public website can still be misused to spend the free allowance. It has size and rate limits, but no sign-in.
+
 
 ## Put it on Vercel
 
